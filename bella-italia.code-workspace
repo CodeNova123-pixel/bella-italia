@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/op123_files"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "bella-italia"
+	}
+}
